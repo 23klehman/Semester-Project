@@ -1,0 +1,14 @@
+[
+    {"song": "Niagara Falls", "artist": "The Weeknd", "genre": "Pop", "mood": "Happy"},
+    {"song": "Cruel Summer", "artist": "Taylor Swift", "genre": "Pop", "mood": "Happy"},
+    {"song": "Dracula", "artist": "Tame Impala", "genre": "Pop", "mood": "Happy"},
+    {"song": "Think Later", "artist": "Tate McRae", "genre": "Pop", "mood": "Focused"},
+    {"song": "Better Now", "artist": "Post Malone", "genre": "Rap", "mood": "Focused"},
+    {"song": "Outside", "artist": "Cardi B", "genre": "Rap", "mood": "Focused"},
+    {"song": "The Fate of Ophelia", "artist": "Taylor Swift", "genre": "Pop", "mood": "Excited"},
+    {"song": "Espresso", "artist": "Sabrina Carpenter", "genre": "Pop", "mood": "Excited"},
+    {"song": "Baby", "artist": "Justin Beiber", "genre": "Pop", "mood": "Excited"},
+    {"song": "I Fall Apart", "artist": "Post Malone", "genre": "Rap", "mood": "Sad"},
+    {"song": "You Broke Me First", "artist": "Tate McRae", "genre": "Pop", "mood": "Sad"},
+    {"song": "How Did It End?", "artist": "Taylor Swift", "genre": "Pop", "mood": "Sad"}
+  ]
